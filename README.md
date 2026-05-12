@@ -3,7 +3,6 @@
 Note: This is a copy of the original project without any private student information.
 The report can be found here: [Report.pdf](https://drive.google.com/file/d/1GRu4MAfg1J8dalp3WWHTYeDv-Js7aegp/view?usp=drive_link)
 
-https://drive.google.com/file/d/1GRu4MAfg1J8dalp3WWHTYeDv-Js7aegp/view?usp=drive_link
 ## Members of Group 4
 - Artemi Kurski
 - Moritz Cermann
