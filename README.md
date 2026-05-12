@@ -1,7 +1,7 @@
 ﻿# GEO1015 Assignment 3 - Automatic Classification of a Point Cloud
 
 Note: This is a copy of the original project without any private student information.
-The report can be found here: [Report.pdf]([https://www.google.com](https://drive.google.com/drive/u/0/folders/1mjfgt9RZppgG92V2OZE2r1C_qAwD9ujo))
+The report can be found here: [Report.pdf](https://drive.google.com/drive/u/0/folders/1mjfgt9RZppgG92V2OZE2r1C_qAwD9ujo)
 
 
 ## Members of Group 4
